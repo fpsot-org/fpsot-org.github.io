@@ -24,3 +24,4 @@
 - repo: fpsot-spec-applications
 - repo: fpsot-spec-appointments
 - repo: fpsot-spec-case
+- repo: fpsot-spec-service-requests
