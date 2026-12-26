@@ -27,3 +27,4 @@
 - repo: fpsot-spec-service-requests
 - repo: fpsot-spec-permits
 - repo: fpsot-spec-integrations
+- repo: fpsot-spec-capability
